@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="240" viewBox="0 0 920 240" fill="none">
+  <rect x="1" y="1" width="918" height="238" rx="12" fill="#111318" stroke="#323949" stroke-width="1.5"/>
+  <rect x="1" y="1" width="8" height="238" rx="4" fill="#0284c7"/>
+  <text x="44" y="54" fill="#38bdf8" font-family="'Cascadia Code',Consolas,monospace" font-size="12" font-weight="600">WINDOWS 10 / 11 (64-BIT) &#183; BUILD V2.0.5</text>
+  <text x="44" y="98" fill="#f1f5f9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="28" font-weight="700">Ldsr Portable</text>
+  <text x="44" y="128" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="14">Standalone x64 build with automated setup bootstrapper and portable ZIP package.</text>
+  <rect x="44" y="156" width="320" height="48" rx="8" fill="#0284c7"/>
+  <text x="204" y="185" text-anchor="middle" fill="#ffffff" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="14.5" font-weight="600">Open Setup &amp; Download Page</text>
+  <rect x="380" y="156" width="210" height="48" rx="8" fill="#171a21" stroke="#323949"/>
+  <text x="485" y="185" text-anchor="middle" fill="#94a3b8" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif" font-size="13" font-weight="500">x86_64 &#183; Latest Release</text>
+</svg>
